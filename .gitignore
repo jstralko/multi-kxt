@@ -1,0 +1,16 @@
+# Debug logs
+*.log
+
+# Binary
+/lobot
+
+# Go build artifacts
+*.o
+*.a
+*.so
+
+# Go test files
+*.test
+*.out
+
+.vscode/
