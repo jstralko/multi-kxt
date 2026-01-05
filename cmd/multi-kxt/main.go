@@ -11,6 +11,7 @@ import (
 	"path/filepath"
 	"syscall"
 
+	"github.com/jstralko/multi-kxt/internal/ui"
 	"k8s.io/client-go/kubernetes"
 	"k8s.io/client-go/tools/clientcmd"
 	"k8s.io/klog/v2"
@@ -181,6 +182,8 @@ func run() error {
 
 	getPods(clientsets[0])
 	getPods(clientsets[1])
+
+	ui.RenderUI()
 
 	return nil
 }
